@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MarkItDownAPI.Api/MarkItDownAPI.Api.csproj" />
+    <Project Path="src/MarkItDownAPI.Application/MarkItDownAPI.Application.csproj" />
+    <Project Path="src/MarkItDownAPI.Domain/MarkItDownAPI.Domain.csproj" />
+    <Project Path="src/MarkItDownAPI.Infrastructure/MarkItDownAPI.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MarkItDownAPI.IntegrationTests/MarkItDownAPI.IntegrationTests.csproj" />
+    <Project Path="tests/MarkItDownAPI.UnitTests/MarkItDownAPI.UnitTests.csproj" />
+  </Folder>
+</Solution>
