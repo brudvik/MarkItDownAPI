@@ -2,7 +2,7 @@
 
 A C# ASP.NET Core Web API wrapper for Microsoft's [MarkItDown](https://github.com/microsoft/markitdown) Python library. Converts various document formats to Markdown.
 
-Project page: [brudvik.org/prosjekter/markitdownapi](https://www.brudvik.org/prosjekter/markitdownapi) · Article (in Norwegian): [running Python in-process with C#](https://www.brudvik.org/artikler/python-i-samme-prosess-som-csharp-markitdown-api)
+Project page: [brudvik.org/prosjekter/markitdownapi](https://www.brudvik.org/prosjekter/markitdownapi?utm_source=github.com) · Article (in Norwegian): [running Python in-process with C#](https://www.brudvik.org/artikler/python-i-samme-prosess-som-csharp-markitdown-api?utm_source=github.com)
 
 ## Features
 
